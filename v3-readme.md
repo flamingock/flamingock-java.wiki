@@ -652,9 +652,9 @@ Please read the [code of conduct][codeOfConduct] for details on our code of cond
 ## LICENSE
 Mongock propject is licensed under the [Apache License Version 2.0][apacheLicense]. See the [LICENSE][mongockLicense] file for details
 
-[contributing]: ./community/CONTRIBUTING.md
-[codeOfConduct]: ./community/CODE_OF_CONDUCT.md
-[mongockLicense]: ./LICENSE.md
+[contributing]: http://www.apache.org/licenses/LICENSE-2.0.html
+[codeOfConduct]: http://www.apache.org/licenses/LICENSE-2.0.html
+[mongockLicense]: http://www.apache.org/licenses/LICENSE-2.0.html
 
 [apacheLicense]: http://www.apache.org/licenses/LICENSE-2.0.html
 [ApplicationRunner]: https://docs.spring.io/spring-boot/docs/current/api/org/springframework/boot/ApplicationRunner.html
